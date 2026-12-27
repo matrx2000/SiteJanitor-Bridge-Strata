@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="SiteJanitor Bridge logo: a bridge">
+  <title>SiteJanitor Bridge</title>
+  <!-- The same frame as the SiteJanitor add-in's icon: a dark square with a teal edge. -->
+  <rect x="6" y="6" width="244" height="244" rx="52" fill="#1a1a1a" stroke="#348597" stroke-width="7"/>
+
+  <!-- Cables -->
+  <g fill="none" stroke="#348597" stroke-width="7" stroke-linecap="round">
+    <path d="M30 170 Q70 150 86 84"/>
+    <path d="M86 84 Q128 196 170 84"/>
+    <path d="M170 84 Q186 150 226 170"/>
+  </g>
+  <!-- Hangers -->
+  <g stroke="#348597" stroke-width="3.5" stroke-linecap="round">
+    <path d="M64 139V170M100 115V170M114 134V170M128 140V170M142 134V170M156 115V170M192 139V170"/>
+  </g>
+
+  <!-- Towers and deck -->
+  <g fill="#e6f1f3">
+    <rect x="79" y="70" width="14" height="134" rx="4"/>
+    <rect x="163" y="70" width="14" height="134" rx="4"/>
+    <rect x="22" y="165" width="212" height="11" rx="5.5"/>
+  </g>
+
+  <!-- What crosses it: a request going one way, its answer the other. -->
+  <circle cx="110" cy="191" r="5" fill="#348597"/>
+  <circle cx="128" cy="191" r="5" fill="#e6f1f3"/>
+  <circle cx="146" cy="191" r="5" fill="#348597"/>
+</svg>

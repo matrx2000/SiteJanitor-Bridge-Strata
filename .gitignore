@@ -1,0 +1,11 @@
+node_modules/
+*.log
+
+# Never commit a token. The server keeps its own outside the project
+# (~/.config/sitejanitor-bridge/strata.json); this is for copies made by hand.
+strata.json
+sitejanitor-bridge.json
+*.token
+
+# Notes a research keeps in the folder the model works in.
+.sitejanitor/
